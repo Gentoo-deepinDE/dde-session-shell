@@ -1,0 +1,38 @@
+# Compiled Object files
+*.slo
+*.lo
+*.o
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+
+build*/
+*.pro.user*
+*.DS_Store
+*.core
+*.autosave
+*.user*
+obj-x86_64-linux-gnu/*
+
+# qm file is auto generate from .ts file
+*.qm
+
+# vim tmp file
+*.swp
+
+*.vscode
+tests/report/*
+.transifexrc
+.cache/
+.cursor/
+# for snipe
+src/global_util/dbus/*
+obj-x86_64-linux-gnu/
+.debhelper/
+.codegraph/
