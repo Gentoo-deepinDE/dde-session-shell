@@ -419,7 +419,7 @@ target_link_libraries(greeter-display-setting
 if (DISABLE_DSS_SNIPE)
     add_subdirectory(lighter-greeter)
 endif ()
-# add_subdirectory(tests)
+add_subdirectory(tests)
 add_subdirectory(plugins)
 add_subdirectory(src/pam-inhibit-autologin)
 
